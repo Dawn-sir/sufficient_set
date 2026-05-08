@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sufficient-core-rex"
+version = "0.1.0"
+description = "V1 implementation skeleton for ReX-style sufficient-region analysis on mmrotate detections."
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23"]
+
+[tool.setuptools.packages.find]
+include = ["sufficient_core_rex*", "disturb_core_sobol*", "disturb_reporting*", "disturb_gt*"]
